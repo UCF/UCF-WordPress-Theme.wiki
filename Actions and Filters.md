@@ -1,3 +1,7 @@
+# This page is a work in progress--please check back soon.
+
+-----
+
 This theme includes the following action and filter hooks, which developers can utilize in a child theme or custom plugin to override specific theme styles or functionality.
 
 ## Navigation
