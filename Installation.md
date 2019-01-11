@@ -7,21 +7,34 @@
 
 ## Installation requirements
 
-This theme is developed and tested against WordPress 4.9.7+ and PHP 5.4.x+. {{Modify version numbers as needed!}}
+This theme is developed and tested against WordPress 4.9.7+ and PHP 5.4.x+.
 
 While this theme should work against any server running the [minimum requirements for WordPress installations](https://wordpress.org/about/requirements/), we cannot guarantee compatibility with, or provide support for, installations on non-LAMP stacks (e.g. Windows installations).
 
 ### Required Plugins
 These plugins *must* be activated for the theme to function properly.
-
-{{Bulleted list of required plugins + links to readmes/documentation here}}
+- [Advanced Custom Fields PRO](https://www.advancedcustomfields.com/)
 
 ### Supported Plugins
 The plugins listed below are extended upon in this theme--this may include custom layouts for feeds, style modifications, etc.  These plugins are not technically required on sites running this theme, and shouldn't be activated on sites that don't require their features.  A plugin does not have to be listed here to be compatible with this theme.
 
 For more information on how these plugins are extended in this theme, please see our [[Plugin Extensions and Overrides docs|Plugin Extensions and Overrides]].
-
-{{Bulleted list of supported plugins + links to readmes/documentation here}}
+- [Athena Shortcodes](https://github.com/UCF/Athena-Shortcodes-Plugin)
+- [Automatic Sections Menus Shortcode](https://github.com/UCF/Section-Menus-Shortcode)
+- [UCF Academic Calendar Plugin](https://github.com/UCF/UCF-Academic-Calendar-Plugin)
+- [UCF Alert Plugin](https://github.com/UCF/UCF-Alert-Plugin)
+- [UCF Charts Plugin](https://github.com/UCF/UCF-Charts-Plugin)
+- [UCF College Custom Taxonomy](https://github.com/UCF/UCF-Colleges-Tax-Plugin)
+- [UCF Events](https://github.com/UCF/UCF-Events-Plugin)
+- [UCF Footer](https://github.com/UCF/UCF-Footer-Plugin)
+- [UCF News](https://github.com/UCF/UCF-News-Plugin)
+- [UCF Pegasus List Shortcode](https://github.com/UCF/UCF-Pegasus-List-Shortcode)
+- [UCF People Custom Post Type](https://github.com/UCF/UCF-People-CPT)
+- [UCF Post List Shortcode](https://github.com/UCF/UCF-Post-List-Shortcode)
+- [UCF Section](https://github.com/UCF/UCF-Section-Plugin)
+- [UCF Social](https://github.com/UCF/UCF-Social-Plugin)
+- [UCF Spotlights](https://github.com/UCF/UCF-Spotlights-Plugin)
+- [UCF Weather Shortcode](https://github.com/UCF/UCF-Weather-Shortcode)
 
 -----
 
@@ -61,9 +74,10 @@ That's it! Now you're ready to start adding content.
 
 After [installing this theme](#installation-instructions), you should perform the following configuration steps:
 
-* {{IF ACF IS REQUIRED:}} [Download this theme's ACF config file](https://github.com/UCF/UCF-WordPress-Theme/blob/master/dev/acf-export.json), and import field groups using the ACF importer under Custom Fields > Tools.
-* {{IF A STATIC FRONT PAGE IS REQUIRED/EXPECTED:}} Create and set a static front page under Settings > Reading.
-* {{Include instructions on assigning header/footer menus here, as needed}}
-* {{IF THEME UTILIZES PREMIUM WEBFONTS:}}If you plan on using [premium webfonts using Cloud.Typography](https://ucf.github.io/Athena-Framework/getting-started/download-install/#webfont-configuration), ensure that webfonts have been properly configured to a Cloud.Typography CSS Key that [allows access to your environment](https://dashboard.typography.com/user-guide/managing-domains). A Cloud.Typography CSS Key URL can be added via the WordPress Customizer (Appearance > Customize > Web Fonts).
+* [Download this theme's ACF config file](https://github.com/UCF/UCF-WordPress-Theme/blob/master/dev/acf-export.json), and import field groups using the ACF importer under Custom Fields > Tools.
 
-{{Add any additional bullet points as necessary}}
+  **NOTE:** Some child themes may be configured to use their own ACF config; check the documentation for dependent child themes for specific field import instructions.
+* Create and set a static front page under Settings > Reading.
+* Create and assign a menu to the "Header Menu" menu location under Appearance > Menus.  The top-level navigation from ucf.edu will be used as fallback navigation if a header menu isn't provided.
+* If desired, create a site footer by assigning widgets to footer columns under Appearance > Widgets.
+* If you plan on using [premium webfonts using Cloud.Typography](https://ucf.github.io/Athena-Framework/getting-started/download-install/#webfont-configuration), ensure that webfonts have been properly configured to a Cloud.Typography CSS Key that [allows access to your environment](https://dashboard.typography.com/user-guide/managing-domains). A Cloud.Typography CSS Key URL can be added via the WordPress Customizer (Appearance > Customize > Web Fonts).
