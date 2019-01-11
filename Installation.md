@@ -37,7 +37,7 @@ Before getting started: make sure you've satisfied all the [installation require
 
     - **via standard (manual) installation**
 
-      Download the theme .zip file here: [https://github.com/UCF/{{My-Project}}/archive/master.zip](https://github.com/UCF/{{My-Project}}/archive/master.zip)
+      Download the theme .zip file here: [https://github.com/UCF/UCF-WordPress-Theme/archive/master.zip](https://github.com/UCF/UCF-WordPress-Theme/archive/master.zip)
 
       This theme can be installed via traditional installation methods if desired.  After downloading the latest theme .zip file onto your computer, [follow the steps on this page](https://codex.wordpress.org/Using_Themes#Adding_New_Themes).
 
@@ -45,7 +45,7 @@ Before getting started: make sure you've satisfied all the [installation require
 
     - **via [WP-CLI](http://wp-cli.org/)**
 
-      `$ wp theme install https://github.com/UCF/{{My-Project}}/archive/master.zip`
+      `$ wp theme install https://github.com/UCF/UCF-WordPress-Theme/archive/master.zip`
 
       See the [WP-CLI docs](https://developer.wordpress.org/cli/commands/theme/install/) for more information.
 2. Activate the theme: from your site's admin, navigate to Appearance > Themes, hover over the theme's thumbnail, and click the "Activate" button that appears.
@@ -61,7 +61,7 @@ That's it! Now you're ready to start adding content.
 
 After [installing this theme](#installation-instructions), you should perform the following configuration steps:
 
-* {{IF ACF IS REQUIRED:}} [Download this theme's ACF config file](https://github.com/UCF/{{My-Project}}/blob/master/dev/acf-export.json), and import field groups using the ACF importer under Custom Fields > Tools.
+* {{IF ACF IS REQUIRED:}} [Download this theme's ACF config file](https://github.com/UCF/UCF-WordPress-Theme/blob/master/dev/acf-export.json), and import field groups using the ACF importer under Custom Fields > Tools.
 * {{IF A STATIC FRONT PAGE IS REQUIRED/EXPECTED:}} Create and set a static front page under Settings > Reading.
 * {{Include instructions on assigning header/footer menus here, as needed}}
 * {{IF THEME UTILIZES PREMIUM WEBFONTS:}}If you plan on using [premium webfonts using Cloud.Typography](https://ucf.github.io/Athena-Framework/getting-started/download-install/#webfont-configuration), ensure that webfonts have been properly configured to a Cloud.Typography CSS Key that [allows access to your environment](https://dashboard.typography.com/user-guide/managing-domains). A Cloud.Typography CSS Key URL can be added via the WordPress Customizer (Appearance > Customize > Web Fonts).
