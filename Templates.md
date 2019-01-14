@@ -1,39 +1,91 @@
-# This page is a work in progress--please check back soon.
-
------
-
 This theme provides the templates listed below, which you can use to style posts, pages, or other custom post types.
 
 ## Navigation
-- [{{Template 1}}](#{{Template-1}})
-- [{{Template 2}}](#{{Template-2}})
-
-{{Add to this list as necessary}}
-
------
-
-## {{Template 1}}
-**Post types:** Post, Page {{Edit this list as needed}}
-
-![{{Template 1}} examples on desktop and mobile screens](img/template-screenshot.jpg)
-{{Update this screenshot!}}
-
-{{Briefly explain what this template looks like and what its best use case scenarios might be; e.g. "This template wraps post content in a narrow, fixed-width container; it is best suited for text-heavy content, such as news articles or blog posts."}}
-
-{{Include any other notable information about this template here--e.g., is it dependent on a custom post type plugin being installed?  Does content hide or rearrange in a unique way on mobile devices?}}
+- [Singular](#singular)
+- [Fullscreen](#fullscreen)
+- [Narrow](#narrow)
+- [UCF Section](#ucf-section)
+- [UCF Spotlight](#ucf-spotlight)
+- [Index (fallback)](#index-fallback)
+- [404](#404)
 
 -----
 
-## {{Template 2}}
-**Post types:** Post, Page {{Edit this list as needed}}
+## Singular
+**Post types:** Post, Page, other custom post types without a unique template available
 
-![{{Template 2}} examples on desktop and mobile screens](img/template-screenshot.jpg)
-{{Update this screenshot!}}
+![Singular template examples on desktop and mobile screens](img/template-singular.jpg)
 
-{{Briefly explain what this template looks like and what its best use case scenarios might be; e.g. "This template wraps post content in a narrow, fixed-width container; it is best suited for text-heavy content, such as news articles or blog posts."}}
+The default template for "singular" posts--posts, pages, and any other custom post type that doesn't have its own template available.
 
-{{Include any other notable information about this template here--e.g., is it dependent on a custom post type plugin being installed?  Does content hide or rearrange in a unique way on mobile devices?}}
+This template wraps post content within a container to enforce a maximum page width.  If your page/post content needs to include any full-width content, you should use the [fullscreen template](#fullscreen) instead.
 
 -----
 
-{{Add more template information for every template provided in this theme.}}
+## Fullscreen
+**Post types:** Post, Page
+
+![Fullscreen template examples on desktop and mobile screens](img/template-fullscreen.jpg)
+
+Unlike the default singular template, the fullscreen template _does not_ wrap its contents in an outer container--allowing page content to span the full width of the screen with no gutters.
+
+This template is best suited for pages/posts that include full-width sections, spotlights, or any other content that needs to span the full width of the browser.  Containers, rows and columns are expected to be controlled manually in the page markup.
+
+-----
+
+## Narrow
+**Post types:** Post, Page
+
+![Narrow template examples on desktop and mobile screens](img/template-narrow.jpg)
+
+This template wraps post content within a container and narrow, centered column at the -lg breakpoint and above.  At the -md breakpoint and lower, the content spans the width of the outer container for readability.
+
+This template is best suited for text-heavy content, such as news articles or blog posts, that doesn't include full-width content.
+
+-----
+
+## UCF Section
+**Post types:** Section
+
+![UCF Section template examples on desktop and mobile screens](img/template-ucf-section.jpg)
+
+This template provides a preview of what a section post would look like when included on a page using the `[ucf-section]` shortcode.
+
+This template is only intended for internal use; we recommend not linking to individual sections and blocking indexing of these posts using a SEO plugin such as Yoast SEO.
+
+Requires the UCF Section plugin.
+
+-----
+
+## UCF Spotlight
+**Post types:** Spotlight
+
+![UCF Spotlight template examples on desktop and mobile screens](img/template-ucf-spotlight.jpg)
+
+This template provides a preview of what a spotlight post would look like when included on a page using the `[ucf-spotlight]` shortcode.
+
+When viewing a "vertical" or "square" spotlight, the spotlight is contained within an outer container.  If a "horizontal" spotlight is being viewed, no container is used (the spotlight will span the full width of the browser).
+
+This template is only intended for internal use; we recommend not linking to individual spotlights and blocking indexing of these posts using a SEO plugin such as Yoast SEO.
+
+Requires the UCF Spotlights plugin.
+
+-----
+
+## Index (fallback)
+**Post types:** n/a
+
+![Index template examples on desktop and mobile screens](img/template-index.jpg)
+
+The absolute fallback template (generic blogroll) for all site content.  You'll see this template in use when you activate this theme on a site without a static front page set, but generally speaking, this template should never be used.
+
+-----
+
+## 404
+**Post types:** n/a
+
+![404 examples on desktop and mobile screens](img/template-404.jpg)
+
+The custom "not found" template provided by this theme.  You'll only see this when WordPress returns a 404.
+
+The 404 template can be modified without a child theme by creating a page with the title "404" and adding your custom 404 content to that page.  The template is designed to detect a page named "404" and use its contents if available.
