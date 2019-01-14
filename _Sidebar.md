@@ -6,6 +6,8 @@
 
 [[Plugin Extensions and Overrides]]
 
+[[Components and Utilities]]
+
 [[Templates]]
 
 
