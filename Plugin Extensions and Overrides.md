@@ -4,7 +4,7 @@ The UCF WordPress Theme provides built-in compatibility for the plugins listed b
 
 - [Athena Shortcodes](#athena-shortcodes)
 - [Automatic Sections Menus Shortcode](#automatic-sections-menus-shortcode)
-- [UCF Academic Calendar Plugin](ucf-academic-calendar-plugin)
+- [UCF Academic Calendar Plugin](#ucf-academic-calendar-plugin)
 - [UCF Alert Plugin](#ucf-alert-plugin)
 - [UCF Charts Plugin](#ucf-charts-plugin)
 - [UCF College Custom Taxonomy](#ucf-college-custom-taxonomy)
