@@ -19,19 +19,19 @@
 [[Actions and Filters]]
 
 - [[Theme activation|Actions and Filters—Theme Activation]]
-- Theme configuration
-- Theme assets and meta tags
-- Galleries
-- Plugin overrides
+- [[Theme configuration|Actions and Filters—Theme Configuration]]
+- [[Theme assets and meta tags|Actions and Filters—Theme Assets and Meta Tags]]
+- [[Galleries|Actions and Filters—Galleries]]
+- [[Plugin overrides|Actions and Filters—Plugin Overrides]]
 
 [[Action and Filter Hooks]]
 
-- Header and footer
-- Media backgrounds
-- Galleries
+- [[Header and footer|Hooks—Header and Footer]]
+- [[Media backgrounds|Hooks—Media Backgrounds]]
+- [[Galleries|Hooks—Galleries]]
 
 [[Pluggable Functions]]
 
-- Header and footer
-- Media backgrounds
-- Plugin overrides
+- [[Header and footer|Pluggable Functions—Header and Footer]]
+- [[Media backgrounds|Pluggable Functions—Media Backgrounds]]
+- [[Plugin overrides|Pluggable Functions—Plugin Overrides]]
