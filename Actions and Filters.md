@@ -1,75 +1,29 @@
-# This page is a work in progress--please check back soon.
+The UCF WordPress Theme executes the majority of its logic by hooking into existing action and filter hooks that fire as WordPress loads.  These action and filter functions are documented here for reference, in case a developer chooses to de-register them and redefine their own custom logic in a child theme.
+
+Everything under this section of the wiki refers to the **functions defined in the UCF WordPress Theme that hook into existing hooks in the WordPress core**--if you're looking for information on custom hooks provided by the theme, please see our [[action and filter hook docs|Action and Filter Hooks]].
 
 -----
 
-This theme includes the following action and filter hooks, which developers can utilize in a child theme or custom plugin to override specific theme styles or functionality.
+## What Actions and Filters are Defined in This Theme?
 
-## Navigation
-- [`{{my_hook_1}}`](#{{my_hook_1}})
-- [`{{my_hook_2}}`](#{{my_hook_2}})
-
-{{Update this list as necessary}}
+**Use the wiki's sidebar navigation to view this theme's defined action and filter functions.**
 
 -----
 
-## `{{my_hook_1}}`
+## How Do I Remove an Action or Filter Defined in the UCF WordPress Theme?
 
-{{Explain what this hook does and why a developer would want/need to utilize it.}}
+If you wish to completely remove an action or filter added by the UCF WordPress Theme in a child theme, you'll need to use `remove_filter()`; however, there is a slight catch: because a child theme is always loaded before its parent theme, you won't be able to call `remove_filter()` directly to remove an action/filter set in the parent, because it won't be registered yet.
 
-### Parameters
-- `${{argument_1}}` _{{string/int/obj/array/bool}}_
-
-    {{Briefly explain what is stored in this param}}
-
-- `${{argument_2}}` _{{string/int/obj/array/bool}}_
-
-    {{Briefly explain what is stored in this param}}
-
-### Return
-
-_{{string/int/obj/array/bool/void}}_: {{Description of what functions using this hook should return}}
-
-### Example usage
+To work around the child/parent theme load order, you'll have to add all `remove_filter()` calls to WordPress's `after_setup_theme` hook, in your child theme's functions.php file:
 
 ```php
-// {{Describe what this filter is doing}}
-function ...( ${{argument_1}}, ${{argument_2}} ) {
-    ...
+// Your child theme's functions.php
+function enable_unused_templates() {
+    remove_filter( 'template_redirect', 'ucfwp_kill_unused_templates' );
 }
-
-add_filter( '{{my_hook_1}}', '...', 10, 2 );
+add_action( 'after_setup_theme', 'enable_unused_templates' );
 ```
 
------
+In this real-world example, we've un-registered the `ucfwp_kill_unused_templates` filter from the `template_redirect` hook, which re-enables front-end views that are otherwise turned off by the UCF WordPress Theme (such as author, attachment, search views, etc.).  You could then define your own custom filter for `template_redirect` if you wish.
 
-## `{{my_hook_2}}`
-
-{{Explain what this hook does and why a developer would want/need to utilize it.}}
-
-### Parameters
-- `${{argument_1}}` _{{string/int/obj/array/bool}}_
-
-    {{Briefly explain what is stored in this param}}
-
-- `${{argument_2}}` _{{string/int/obj/array/bool}}_
-
-    {{Briefly explain what is stored in this param}}
-
-### Return
-
-_{{string/int/obj/array/bool/void}}_: {{Description of what functions using this hook should return}}
-
-### Example usage
-
-```php
-// {{Describe what this filter is doing}}
-function ...( ${{argument_1}}, ${{argument_2}} ) {
-    ...
-}
-
-add_filter( '{{my_hook_2}}', '...', 10, 2 );
-```
-
------
-
-{{Add hook information as needed for all hooks provided in this theme}}
+**NOTE:** These instructions are provided for reference only--use your best judgment when de-registering actions and filters in this theme.  Know that removal of code could have unintended consequences and possibly break things.
