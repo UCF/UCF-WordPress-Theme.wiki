@@ -1,4 +1,4 @@
-The UCF WordPress Theme is designed to be overridable by child themes with [action and filter hooks](Actions and Filters) and pluggable functions.
+The UCF WordPress Theme is designed to be overridable by child themes with [[action and filter hooks|Actions and Filters]] and pluggable functions.
 
 Unlike actions and filters, which let you modify content or perform actions within some part of a function, a pluggable function can be completely overridden by a plugin or child theme.  For more information on how child theme overrides work, please see [WordPress's documentation on child themes](https://developer.wordpress.org/themes/advanced-topics/child-themes/).
 
