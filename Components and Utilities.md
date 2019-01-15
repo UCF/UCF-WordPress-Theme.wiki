@@ -21,7 +21,45 @@ In addition to having access to [Athena Framework styles](https://ucf.github.io/
 
 ## Chevron lists
 
-TODO
+![Demo of basic horizontal chevron lists](img/chevron-list.jpg)
+
+Add extra emphasis to an unordered list with gold chevron icons (using FontAwesome).
+
+Gold chevrons will grow and shrink relative to the font size of the unordered list.
+
+### Basic usage
+
+```html
+<ul class="list-chevrons">
+<li>list item</li>
+<li>list item</li>
+<li>list item</li>
+</ul>
+```
+
+The `.list-chevrons` list can be combined with other utility classes to modify the space between each list item, or re-arrange how they're stacked:
+
+### Vertical list
+
+```html
+<ul class="list-chevrons d-flex flex-column">
+<li>list item</li>
+<li>list item</li>
+<li>list item</li>
+</ul>
+```
+
+### Horizontal list with increased space between each list item
+
+```html
+<ul class="list-chevrons">
+<li class="mr-3">list item</li>
+<li class="mr-3">list item</li>
+<li>list item</li>
+</ul>
+```
+
+**NOTE**: Chevron lists are currently not compatible with Athena's `.nav` classes.
 
 -----
 
@@ -200,16 +238,62 @@ This button is always applied to page headers that include video.  This button s
 
 ## Box shadows
 
-TODO
+![Example of soft and hard box shadows](img/box-shadows.jpg)
+
+Hard and soft box shadow utility classes allow you to add emphasis to block-level elements.  **Use sparingly!**
+
+### Classes
+
+#### `.box-shadow-soft`
+Adds a soft, spread, dark shadow.
+
+#### `.box-shadow-soft-inverse`
+Adds a soft, spread, white shadow.
+
+#### `.box-shadow-hard`
+Adds a sharp, 1px dark shadow.
+
+#### `.box-shadow-hard-inverse`
+Adds a sharp, 1px white shadow.
 
 -----
 
 ## Rotate
 
-TODO
+![Example of left- and right-rotated images](img/rotate-utils.jpg)
+
+Rotation utilities are available to add visual contrast for block-level elements.  Useful for showcasing things like publications, viewbooks, etc.  **Use sparingly!**
+
+Not recommended for text, buttons, etc. due to readability concerns.
+
+### Classes
+
+#### `.rotate-left`
+Rotates the element at a slight left angle.
+
+#### `.rotate-right`
+Rotates the element at a slight right angle.
 
 -----
 
 ## Text shadows
 
-TODO
+![Example of soft and hard text shadows](img/text-shadows.jpg)
+
+Hard and soft text shadow utility classes allow you to add emphasis to text.  **Use sparingly!**
+
+Best suited for text overlaid on top of high-contrast media background images/video to help improve readability.
+
+### Classes
+
+#### `.text-shadow-soft`
+Adds a soft, spread, dark shadow.
+
+#### `.text-shadow-soft-inverse`
+Adds a soft, spread, white shadow.
+
+#### `.text-shadow-hard`
+Adds a sharp, 1px dark shadow.
+
+#### `.text-shadow-hard-inverse`
+Adds a sharp, 1px white shadow.
