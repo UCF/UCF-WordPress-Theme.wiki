@@ -18,7 +18,7 @@
 
 [[Actions and Filters]]
 
-- [[Theme activation|Actions and Filters--Theme Activation]]
+- [[Theme activation|Actions and Filters‐‐Theme Activation]]
 - Theme configuration
 - Theme assets and meta tags
 - Galleries
