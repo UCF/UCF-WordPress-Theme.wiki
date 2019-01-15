@@ -1,11 +1,11 @@
-## Getting Started
+# Getting Started
 
 [[Home]]
 
 [[Installation]]
 
 
-## What's Included
+# What's Included
 
 [[Templates]]
 
@@ -14,12 +14,16 @@
 [[Plugin Extensions and Overrides]]
 
 
-## For Developers
+# For Developers
 
-### [[Actions and Filters]]
+[[Actions and Filters]]
 
-TODO
+- TODO
+- TODO
+- TODO
 
-### Pluggable Functions
+[[Pluggable Functions]]
 
-TODO
+- TODO
+- TODO
+- TODO
