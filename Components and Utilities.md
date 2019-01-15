@@ -1,7 +1,3 @@
-# This page is a work in progress--please check back soon.
-
------
-
 In addition to having access to [Athena Framework styles](https://ucf.github.io/Athena-Framework/), the components and utilities listed below are available for use with the UCF WordPress Theme:
 
 ## Navigation
