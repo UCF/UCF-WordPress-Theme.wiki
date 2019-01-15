@@ -18,12 +18,20 @@
 
 [[Actions and Filters]]
 
-- TODO
-- TODO
-- TODO
+- Theme activation
+- Theme configuration
+- Theme assets and meta tags
+- Galleries
+- Plugin overrides
+
+[[Action and Filter Hooks]]
+
+- Header and footer
+- Media backgrounds
+- Galleries
 
 [[Pluggable Functions]]
 
-- TODO
-- TODO
-- TODO
+- Header and footer
+- Media backgrounds
+- Plugin overrides
