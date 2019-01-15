@@ -1,16 +1,25 @@
-# Overview
+# Getting Started
 
 [[Home]]
 
 [[Installation]]
 
-[[Plugin Extensions and Overrides]]
+
+# What's Included
+
+[[Templates]]
 
 [[Components and Utilities]]
 
-[[Templates]]
+[[Plugin Extensions and Overrides]]
 
 
 # For Developers
 
-[[Actions and Filters]]
+## [[Actions and Filters]]
+
+TODO
+
+## Pluggable Functions
+
+TODO
