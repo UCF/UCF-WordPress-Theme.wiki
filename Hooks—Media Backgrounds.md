@@ -2,7 +2,7 @@
 
 -----
 
-## Navigation
+## Filters
 - [`{{my_hook_1}}`](#{{my_hook_1}})
 - [`{{my_hook_2}}`](#{{my_hook_2}})
 

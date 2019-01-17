@@ -1,73 +1,69 @@
-# This page is a work in progress--please check back soon.
+## Filters
+- [`ucfwp_gallery_display`](#ucfwp_gallery_display)
+- [`ucfwp_gallery_valid_col_options`](#ucfwp_gallery_valid_col_options)
+- [`ucfwp_gallery_default_col_options`](#ucfwp_gallery_default_col_options)
 
 -----
 
-## Navigation
-- [`{{my_hook_1}}`](#{{my_hook_1}})
-- [`{{my_hook_2}}`](#{{my_hook_2}})
+## `ucfwp_gallery_display`
 
-{{Update this list as necessary}}
-
------
-
-## `{{my_hook_1}}`
-
-{{Explain what this hook does and why a developer would want/need to utilize it.}}
+Called in `ucfwp_gallery_overrides()`.  Allows overriding of the markup generated for galleries in this theme.
 
 ### Parameters
-- `${{argument_1}}` _{{string/int/obj/array/bool}}_
+- `$markup` _string_
 
-    {{Briefly explain what is stored in this param}}
+    The generated gallery markup
 
-- `${{argument_2}}` _{{string/int/obj/array/bool}}_
+- `$gallery_id` _string_
 
-    {{Briefly explain what is stored in this param}}
+    Unique ID attribute for the gallery's outermost wrapper element.
+- `$attachments` _array_
+
+    Array of attachment post objects.
+- `$atts` _array_
+
+    The attributes from the gallery shortcode.
 
 ### Return
 
-_{{string/int/obj/array/bool/void}}_: {{Description of what functions using this hook should return}}
-
-### Example usage
-
-```php
-// {{Describe what this filter is doing}}
-function ...( ${{argument_1}}, ${{argument_2}} ) {
-    ...
-}
-
-add_filter( '{{my_hook_1}}', '...', 10, 2 );
-```
+_string_: The gallery markup
 
 -----
 
-## `{{my_hook_2}}`
+## `ucfwp_gallery_valid_col_options`
 
-{{Explain what this hook does and why a developer would want/need to utilize it.}}
+Called by `ucfwp_gallery_get_valid_col_options()`.  Returns all the valid size options for a gallery's columns.
 
 ### Parameters
-- `${{argument_1}}` _{{string/int/obj/array/bool}}_
+- `$sizes` _array_
 
-    {{Briefly explain what is stored in this param}}
-
-- `${{argument_2}}` _{{string/int/obj/array/bool}}_
-
-    {{Briefly explain what is stored in this param}}
+    Array of integers representing valid `.col-*` sizes
 
 ### Return
 
-_{{string/int/obj/array/bool/void}}_: {{Description of what functions using this hook should return}}
-
-### Example usage
-
-```php
-// {{Describe what this filter is doing}}
-function ...( ${{argument_1}}, ${{argument_2}} ) {
-    ...
-}
-
-add_filter( '{{my_hook_2}}', '...', 10, 2 );
-```
+_array_: Array of integers representing valid `.col-*` sizes
 
 -----
 
-{{Add hook information as needed for all hooks provided in this theme}}
+## `ucfwp_gallery_default_col_options`
+
+Called by `ucfwp_gallery_get_default_col_options()`.  Returns a default set of gallery column sizes per Athena Framework breakpoint.
+
+### Parameters
+- `$size_defaults` _array_
+
+    Associative array of per-breakpoint names and size integers.  Expected format:
+
+    ```php
+    array(
+        'column_size'    => 12,
+        'column_size_sm' => 6,
+        'column_size_md' => 6,
+        'column_size_lg' => 4,
+        'column_size_xl' => 3
+    )
+    ```
+
+### Return
+
+_array_: Associative array of per-breakpoint names and size integers.
