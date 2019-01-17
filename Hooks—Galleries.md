@@ -1,4 +1,6 @@
-## Filters
+## Navigation
+
+### Filters
 - [`ucfwp_gallery_display`](#ucfwp_gallery_display)
 - [`ucfwp_gallery_valid_col_options`](#ucfwp_gallery_valid_col_options)
 - [`ucfwp_gallery_default_col_options`](#ucfwp_gallery_default_col_options)
@@ -7,7 +9,7 @@
 
 ## `ucfwp_gallery_display`
 
-Called in `ucfwp_gallery_overrides()`.  Allows overriding of the markup generated for galleries in this theme.
+Allows overriding of the markup generated for galleries in this theme.
 
 ### Parameters
 - `$markup` _string_
@@ -32,7 +34,7 @@ _string_: The gallery markup
 
 ## `ucfwp_gallery_valid_col_options`
 
-Called by `ucfwp_gallery_get_valid_col_options()`.  Returns all the valid size options for a gallery's columns.
+Returns all the valid size options for a gallery's columns.
 
 ### Parameters
 - `$sizes` _array_
@@ -47,7 +49,7 @@ _array_: Array of integers representing valid `.col-*` sizes
 
 ## `ucfwp_gallery_default_col_options`
 
-Called by `ucfwp_gallery_get_default_col_options()`.  Returns a default set of gallery column sizes per Athena Framework breakpoint.
+Returns a default set of gallery column sizes per Athena Framework breakpoint.
 
 ### Parameters
 - `$size_defaults` _array_

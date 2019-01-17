@@ -37,7 +37,7 @@ add_action( 'after_body_open', 'pre_header_content' );
 
 ## `ucfwp_get_header_images_before`
 
-Called in `ucfwp_get_header_images()`.  Allows for early overriding of the per-breakpoint header images that are fetched for a given post or term object.
+Allows for early overriding of the per-breakpoint header images that are fetched for a given post or term object.
 
 ### Parameters
 - `$images` _array_
@@ -83,7 +83,7 @@ add_filter( 'ucfwp_get_header_images_before', 'person_header_images', 10, 2 );
 
 ## `ucfwp_get_header_images_after`
 
-Called in `ucfwp_get_header_images()`.  Allows for late overriding of the per-breakpoint header images that are fetched for a given post or term object.
+Allows for late overriding of the per-breakpoint header images that are fetched for a given post or term object.
 
 ### Parameters
 - `$images` _array_
@@ -130,7 +130,7 @@ add_filter( 'ucfwp_get_header_images_after', 'fallback_header_images', 10, 2 );
 
 ## `ucfwp_get_header_videos_before`
 
-Called in `ucfwp_get_header_videos()`.  Allows for early overriding of the header videos that are fetched for a given post or term object.
+Allows for early overriding of the header videos that are fetched for a given post or term object.
 
 ### Parameters
 - `$videos` _array_
@@ -182,7 +182,7 @@ _array_: An associative array of video type strings and the urls for those types
 
 ## `ucfwp_get_header_title_before`
 
-Called in `ucfwp_get_header_title()`.  Allows for early overriding of the title (h1) text used for the given post/term object.
+Allows for early overriding of the title (h1) text used for the given post/term object.
 
 ### Parameters
 - `$title` _string_
@@ -201,7 +201,7 @@ _string_: The title text to use for the post/term object
 
 ## `ucfwp_get_header_title_after`
 
-Called in `ucfwp_get_header_title()`.  Allows for late overriding of the title (h1) text used for the given post/term object, after theme logic and custom meta values are applied.
+Allows for late overriding of the title (h1) text used for the given post/term object, after theme logic and custom meta values are applied.
 
 ### Parameters
 - `$title` _string_
@@ -220,7 +220,7 @@ _string_: The title text to use for the post/term object
 
 ## `ucfwp_get_header_subtitle_before`
 
-Called in `ucfwp_get_header_subtitle()`.  Allows for early overriding of the subtitle text used for the given post/term object.
+Allows for early overriding of the subtitle text used for the given post/term object.
 
 ### Parameters
 - `$subtitle` _string_
@@ -239,7 +239,7 @@ _string_: The subtitle text to use for the post/term object
 
 ## `ucfwp_get_header_subtitle_after`
 
-Called in `ucfwp_get_header_subtitle()`.  Allows for late overriding of the subtitle text used for the given post/term object, after custom meta values are applied.
+Allows for late overriding of the subtitle text used for the given post/term object, after custom meta values are applied.
 
 ### Parameters
 - `$subtitle` _string_
