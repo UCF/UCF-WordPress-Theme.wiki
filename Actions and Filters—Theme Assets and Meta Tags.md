@@ -82,7 +82,7 @@ Prints the Google Tag Manager script tag in the document head if a GTM ID is set
 -----
 
 ## `ucfwp_google_tag_manager_noscript`
-**Hooks into:** [[`after_body_open`|Hooks—Header and Footer]]
+**Hooks into:** `after_body_open` [[(more info)|Hooks—Header and Footer#after_body_open]]
 
 **Priority:** 0
 
