@@ -1,3 +1,91 @@
-# This page is a work in progress--please check back soon.
+## Navigation
+
+### Action functions
+- [`ucfwp_init`](#ucfwp_init)
+- [`ucfwp_define_customizer_sections`](#ucfwp_define_customizer_sections)
+- [`ucfwp_define_customizer_fields`](#ucfwp_define_customizer_fields)
+- [`ucfwp_kill_unused_templates`](#ucfwp_kill_unused_templates)
+- [`ucfwp_kill_unused_widgets`](#ucfwp_kill_unused_widgets)
+- [`ucfwp_kill_comments`](#ucfwp_kill_comments)
+
+### Filter functions
+- [`ucfwp_custom_mimes`](#ucfwp_custom_mimes)
 
 -----
+
+## `ucfwp_init`
+**Hooks into:** `after_setup_theme`
+
+**Priority:** 10 (default)
+
+Initialization functions to be fired early when WordPress loads the theme.
+
+`add_theme_support()` calls, image size registration, menu location registration, and sidebar registration take place in this hook.
+
+-----
+
+## `ucfwp_define_customizer_sections`
+**Hooks into:** `customize_register`
+
+**Priority:** 10 (default)
+
+Defines sections used in the WordPress Customizer.
+
+-----
+
+## `ucfwp_define_customizer_fields`
+**Hooks into:** `customize_register`
+
+**Priority:** 10 (default)
+
+Defines settings and controls used in the WordPress Customizer.
+
+-----
+
+## `ucfwp_kill_unused_templates`
+**Hooks into:** `template_redirect`
+
+**Priority:** 10 (default)
+
+Disables attachment pages, author pages, daily archive pages, search, and feeds; redirects requests for these pages to the homepage.
+
+-----
+
+## `ucfwp_kill_unused_widgets`
+**Hooks into:** `widgets_init`
+
+**Priority:** 10 (default)
+
+Disable widgets that aren't supported by this theme.
+
+-----
+
+## `ucfwp_kill_comments`
+**Hooks into:** `init`
+
+**Priority:** 10 (default)
+
+Provides an opinionated set of overrides for this theme that disables comments, trackbacks, and pingbacks sitewide, and hides references to comments in the WordPress admin to reduce clutter.
+
+**If your site requires comments, you should un-register this action** in a child theme, like so:
+
+```php
+// Your child theme's functions.php
+function reenable_comments() {
+    remove_action( 'init', 'ucfwp_kill_comments' );
+}
+add_action( 'after_setup_theme', 'reenable_comments' );
+```
+
+Since the UCF WordPress Theme doesn't provide a comment template, your child theme will need to provide one in order to display comments.  You'll also need to override the singular.php template, or create a single.php template that displays the comment template.
+
+For more information, see the [WordPress Theme Handbook article on comment templates](https://developer.wordpress.org/themes/template-files-section/partial-and-miscellaneous-template-files/comments/).
+
+-----
+
+## `ucfwp_custom_mimes`
+**Hooks into:** `upload_mimes`
+
+**Priority:** 10 (default)
+
+Override's WordPress's default list of allowed file types in the media library to allow extra types when using this theme (svg, json).
