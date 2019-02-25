@@ -35,7 +35,7 @@
 
 - [[Header and footer|Hooks—Header and Footer]]
 - [[Media backgrounds|Hooks—Media Backgrounds]]
-- [[Template Parts|Hooks—Template Parts]]
+- [[Template parts|Hooks—Template Parts]]
 - [[Galleries|Hooks—Galleries]]
 
 [[Pluggable Functions]]
