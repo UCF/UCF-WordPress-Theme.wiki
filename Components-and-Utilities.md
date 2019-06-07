@@ -5,7 +5,7 @@ In addition to having access to [Athena Framework styles](https://ucf.github.io/
 ### Components
 - [Chevron lists](#chevron-lists)
 - [Count up (animated number increments)](#animated-number-increments)
-- [Fact grids, icons](#fact-grid-icons)
+- [Fact grids, icons](#fact-grids-icons)
 - [Media background video start/stop buttons](#media-background-video-startstop-buttons)
 
 ### Utilities
