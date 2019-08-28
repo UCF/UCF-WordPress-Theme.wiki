@@ -33,6 +33,7 @@
 
 [[Action and Filter Hooks]]
 
+- [[Theme configuration|Hooks—Theme Configuration]]
 - [[Header and footer|Hooks—Header and Footer]]
 - [[Media backgrounds|Hooks—Media Backgrounds]]
 - [[Template parts|Hooks—Template Parts]]
