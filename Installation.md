@@ -32,7 +32,6 @@ For more information on how these plugins are extended in this theme, please see
 - [UCF People Custom Post Type](https://github.com/UCF/UCF-People-CPT)
 - [UCF Post List Shortcode](https://github.com/UCF/UCF-Post-List-Shortcode)
 - [UCF Section](https://github.com/UCF/UCF-Section-Plugin)
-- [UCF Social](https://github.com/UCF/UCF-Social-Plugin)
 - [UCF Spotlights](https://github.com/UCF/UCF-Spotlights-Plugin)
 - [UCF Weather Shortcode](https://github.com/UCF/UCF-Weather-Shortcode)
 
