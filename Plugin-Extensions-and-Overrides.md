@@ -15,7 +15,6 @@ The UCF WordPress Theme provides built-in compatibility for the plugins listed b
 - [UCF People Custom Post Type](#ucf-people-custom-post-type)
 - [UCF Post List Shortcode](#ucf-post-list-shortcode)
 - [UCF Section](#ucf-section)
-- [UCF Social](#ucf-social)
 - [UCF Spotlights](#ucf-spotlights)
 - [UCF Weather Shortcode](#ucf-weather-shortcode)
 
@@ -112,10 +111,6 @@ The UCF WordPress Theme provides built-in compatibility for the plugins listed b
 - Adds meta fields for easy customization of sections.
 - Updates the markup for sections to utilize custom meta values available in this theme.
 - Includes a single-ucf_section.php template to allow accurate previews of unpublished sections.
-
-
-## UCF Social
-- Includes style overrides for social network icons within social feeds.
 
 
 ## UCF Spotlights
