@@ -10,6 +10,9 @@
 
 ### Filter functions
 - [`ucfwp_custom_mimes`](#ucfwp_custom_mimes)
+- [`ucfwp_kses_allowed_html`](#ucfwp_kses_allowed_html)
+- [`ucfwp_modify_attachment_links`](#ucfwp_modify_attachment_links)
+- [`ucfwp_excerpt_more`](#ucfwp_excerpt_more)
 
 -----
 
@@ -89,3 +92,32 @@ For more information, see the [WordPress Theme Handbook article on comment templ
 **Priority:** 10 (default)
 
 Override's WordPress's default list of allowed file types in the media library to allow extra types when using this theme (svg, json).
+
+-----
+
+## `ucfwp_kses_allowed_html`
+**Hooks into:** `wp_kses_allowed_html`
+
+**Priority:** 10
+
+Overrides allowed HTML tags and their allowed attributes for HTML added to post content.  In particular, this hook enables tags and attributes necessary for Athena component usage, and also re-enables other blacklisted elements for convenience, such as `<iframe>`s.
+
+-----
+
+## `ucfwp_modify_attachment_links`
+**Hooks into:** `attachment_link`
+
+**Priority:** 20
+
+Modifies attachment links to point directly to individual files instead of single attachment views.
+
+Takes effect only when the `ucfwp_kill_unused_templates` hook is registered, and/or if the `ucfwp_enable_attachment_link_rewrites` hook has been passed a custom value.
+
+-----
+
+## `ucfwp_excerpt_more`
+**Hooks into:** `excerpt_more`
+
+**Priority:** 10 (default)
+
+Modifies the string printed at the end of post excerpts.
