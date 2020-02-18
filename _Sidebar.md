@@ -1,11 +1,11 @@
-# Getting Started
+### Getting Started
 
 [[Home]]
 
 [[Installation]]
 
 
-# What's Included
+### What's Included
 
 [[Templates]]
 
@@ -14,7 +14,7 @@
 [[Plugin Extensions and Overrides]]
 
 
-# For Developers
+### For Developers
 
 [[Template Parts]]
 
