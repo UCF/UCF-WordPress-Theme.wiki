@@ -7,7 +7,7 @@
 
 ## Installation requirements
 
-This theme is developed and tested against WordPress 4.9.7+ and PHP 5.4.x+.
+This theme is developed and tested against WordPress 5.3+ and PHP 7+.
 
 While this theme should work against any server running the [minimum requirements for WordPress installations](https://wordpress.org/about/requirements/), we cannot guarantee compatibility with, or provide support for, installations on non-LAMP stacks (e.g. Windows installations).
 
