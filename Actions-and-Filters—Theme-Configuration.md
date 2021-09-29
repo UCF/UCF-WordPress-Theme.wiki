@@ -52,7 +52,7 @@ Defines settings and controls used in the WordPress Customizer.
 
 Disables attachment pages, author pages, daily archive pages, search, and feeds; redirects requests for these pages to the homepage.
 
-**If your site requires any of the views listed above, you should un-register this action** in a child theme, like so:
+**If your site requires any of the templates listed above, you should un-register this action** in a child theme, like so:
 
 ```php
 // Your child theme's functions.php
@@ -62,7 +62,7 @@ function reenable_templates() {
 add_action( 'after_setup_theme', 'reenable_templates' );
 ```
 
-You can then optionally define your own custom behavior for the `template_redirect` hook in your child theme if you'd like to still redirect some views, or add your own custom view redirection behavior.
+You can then optionally define your own custom behavior for the `template_redirect` hook in your child theme if you'd like to still redirect some templates, or add your own custom template redirection behavior.
 
 -----
 
