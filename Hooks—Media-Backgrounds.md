@@ -74,7 +74,7 @@ _string_: A valid `object-position` value.
 
 Allows adjustment of the minimum screen size at which media background videos should be loaded.
 
-**NOTE:** by default, this theme disables loading of background videos at the -xs breakpoint (below 576px wide).  While this option is available for flexibility, **we don't recommend changing this value** for performance reasons.
+**NOTE:** by default, this theme disables loading of background videos at Athena's -xs breakpoint (below 576px wide).  While this option is available for flexibility, **we don't recommend changing this value** for performance reasons.
 
 ### Parameters
 - `$width` _int_
