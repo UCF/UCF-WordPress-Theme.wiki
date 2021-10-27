@@ -17,6 +17,8 @@
 
 ## `after_body_open`
 
+**Deprecated in v0.7.3**-- Use `wp_body_open` instead.
+
 This action executes in header.php, immediately below where the university header renders, and immediately above the site header/navigation.  Use it to echo markup or scripts that have to be placed after the document's opening `<body>` tag.
 
 ### Parameters
