@@ -30,7 +30,7 @@ Enqueues front-end CSS and JS, including a Cloud.Typography CSS key and localize
 
 **Priority:** 1
 
-De-registers and re-registers a CDN-hosted version of jQuery early in the document head.
+De-registers and re-registers a CDN-hosted version of jQuery early in either the document footer (default as of v0.7.3) or the document header, depending on the site's "jQuery Enqueue Location" Customizer setting value.
 
 -----
 
