@@ -18,11 +18,6 @@
 
 [[Template Parts]]
 
-- [[Headers|Template Parts—Headers]]
-- [[Header contents|Template Parts—Header Contents]]
-- [[Navs|Template Parts—Navs]]
-- [[Footers|Template Parts—Footers]]
-
 [[Actions and Filters]]
 
 - [[Theme activation|Actions and Filters—Theme Activation]]
