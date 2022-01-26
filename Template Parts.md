@@ -1,6 +1,6 @@
 As of v0.4.0, The UCF WordPress Theme is configured to use template parts for displaying distinct chunks within templates.  Template parts in the UCF WordPress Theme can be overridden within a child theme by simply redefining the template in the child theme at the same location (`template-parts/filename.php`).
 
-Barring some exceptions for backward compatibility with older versions of the theme, all template parts are loaded using WordPress's built-in function [`get_template_part()`](https://developer.wordpress.org/reference/functions/get_template_part/).
+Barring some exceptions for backward compatibility with older versions of the theme, all template parts are loaded using WordPress's built-in function [`get_template_part()`](https://developer.wordpress.org/reference/functions/get_template_part/) under the hood.
 
 Filenames for these template parts consist of two chunks: a **slug**, which corresponds to one of the four template part types listed above, and an optional **name**.  The slug and name are separated by a single dash "-" (`{slug}-{name}.php`).  Template parts without a name are considered the default template part for that given slug.
 
