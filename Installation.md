@@ -79,4 +79,3 @@ After [installing this theme](#installation-instructions), you should perform th
 * Create and set a static front page under Settings > Reading.
 * Create and assign a menu to the "Header Menu" menu location under Appearance > Menus.  The top-level navigation from ucf.edu will be used as fallback navigation if a header menu isn't provided.
 * If desired, create a site footer by assigning widgets to footer columns under Appearance > Widgets.
-* If you plan on using [premium webfonts using Cloud.Typography](https://ucf.github.io/Athena-Framework/getting-started/download-install/#webfont-configuration), ensure that webfonts have been properly configured to a Cloud.Typography CSS Key that [allows access to your environment](https://dashboard.typography.com/user-guide/managing-domains). A Cloud.Typography CSS Key URL can be added via the WordPress Customizer (Appearance > Customize > Web Fonts).
